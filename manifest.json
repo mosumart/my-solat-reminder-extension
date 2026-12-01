@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "MySolatReminder - Waktu Solat JAKIM",
+  "version": "1.0.5",
+  "author": "Supian Mustapa (@mosumartdesign)",
+  "description": "Peringatan waktu solat tepat selaras JAKIM Malaysia. Dibina oleh Supian Mustapa for @mosumartdesign.",
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://api.waktusolat.app/*",
+    "https://*.jakim.gov.my/*",
+    "https://api.aladhan.com/*",
+    "https://ipapi.co/*",
+    "https://freeipapi.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "MySolatReminder by Supian Mustapa (@mosumartdesign)",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/*",
+        "icons/*"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
